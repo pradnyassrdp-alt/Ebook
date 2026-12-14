@@ -58,6 +58,7 @@ if (GOOGLE_ADS_ID) {
 :root{--ocean:#1F3B52;--teal:#3F7180;--sea:#9CC3C4;--blush:#F0B5B0;--apricot:#F6C08E;--cream:#F8EEE4;--paper:#FCF8F4;--ink:#1F3B52;--muted:#56707F;--line:#E8DDD2;--seaL:#E3EFEE;--blushL:#FBE6E2;--apL:#FDEBD8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+[id]{scroll-margin-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'Jost',system-ui,sans-serif;font-weight:400;font-size:17px;line-height:1.65}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--teal)}
@@ -359,6 +360,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
 
 <!-- THE ROUTINE -->
 <section class="flow-sec" id="routine">
+  <span id="how-it-works" style="position:absolute" aria-hidden="true"></span>
   <div class="wrap">
     <div class="sec-head center rv-in">
       <p class="eyebrow">The daily routine</p>
@@ -447,7 +449,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
 </section>
 
 <!-- SCIENCE -->
-<section class="sci">
+<section class="sci" id="research">
   <div class="wrap">
     <div class="sec-head center rv-in"><p class="eyebrow">What research says</p><h2>Ancient practice, measurable effects</h2></div>
     <div class="sci-grid">
@@ -475,7 +477,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
 </section>
 
 <!-- PROMISE -->
-<section class="promise">
+<section class="promise" id="promise">
   <div class="wrap">
     <div class="sec-head center rv-in" style="margin-bottom:28px"><p class="eyebrow">The 30-Day Shift Promise</p><h2>Give it 30 sincere days. I will walk with you.</h2></div>
     <p class="pquote rv-in">“I know what 30 sincere days can do. If you show up for yourself, I will show up for you.”<span>Pradnya</span></p>
